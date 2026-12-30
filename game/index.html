@@ -441,13 +441,13 @@ function draw() {
   }
   // on-canvas scoreboard: end, hammer, score
   const hammer = (end % 2 === 1) ? "yellow" : "red";
-  px(14, 12, 330, 44, "rgba(74,44,18,.92)");
-  px(14, 12, 330, 4, "#e8a33d");
+  px(14, 12, 452, 44, "rgba(74,44,18,.92)");
+  px(14, 12, 452, 4, "#e8a33d");
   ctx.fillStyle = "#f7e8c9"; ctx.font = "bold 17px Courier New"; ctx.textAlign = "left";
   ctx.fillText("END " + Math.min(end, ENDS) + "/" + ENDS + "   YOU " + score.red + " - " + score.yellow + " BRAM", 26, 40);
   ctx.font = "bold 13px Courier New";
   ctx.fillStyle = hammer === "red" ? "#ff8a7a" : "#ffd76a";
-  ctx.fillText("🔨 HAMMER: " + (hammer === "red" ? "YOU" : "BRAM"), 238, 40);
+  ctx.fillText("HAMMER: " + (hammer === "red" ? "YOU" : "BRAM"), 238, 40);
   ctx.restore();
 }
 
