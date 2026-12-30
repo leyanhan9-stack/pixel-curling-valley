@@ -6,7 +6,7 @@ with WebAudio (no audio assets).
 
 ## How to play
 
-Open `index.html` in any browser. No build step, no dependencies.
+Open `game/index.html` in any browser. No build step, no dependencies.
 
 - **Drag** back from your red stone like a slingshot and release to throw.
   Longer drag = more power. A dotted line predicts the path.
