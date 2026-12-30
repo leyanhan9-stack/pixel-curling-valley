@@ -1,3 +1,8 @@
+// Pixel Curling Valley — entry program for make.fun's "Make the best curling game" bounty.
+// The game itself is a single self-contained page at game/index.html: pixel-art farm-town
+// curling against Farmer Bram, drag-to-throw with spin and sweeping, and a WebAudio
+// chiptune loop. This program hands the game, its screenshots and the dossier in.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
@@ -158,6 +163,11 @@ function dossierRefusals(dir: string, root: 'game' | 'app', caps: DossierCaps): 
     }
   }
   return found;
+}
+
+// Hand-in banner: names the entry in the grader log so a run is easy to spot.
+if (!process.exitCode) {
+  console.log('Pixel Curling Valley: game/, screenshots/ and dossier.json handed in from ' + here);
 }
 
 /** What main.ts prints on stderr when buildDossier refuses: every refusal dossierRefusals finds, then buildDossier's own words. */
